@@ -1,8 +1,8 @@
 {
   "collection": "homeopathy",
   "source_system": "private Master E.K. Learning Library factory",
-  "source_commit": "cedb5c01314e64979e1f2a61059a468c8ee76281",
-  "generated_at": "2026-12-25T14:22:01.926660+00:00",
+  "source_commit": "354af79862c6d8351513b926458b7d21301c5691",
+  "generated_at": "2026-12-25T14:23:09.600409+00:00",
   "languages": [
     "en",
     "te",
@@ -56,7 +56,7 @@
     ]
   },
   "materia_publishable": {
-    "count": 65,
+    "count": 66,
     "positions": [
       39,
       40,
@@ -122,7 +122,8 @@
       110,
       112,
       113,
-      114
+      114,
+      117
     ]
   },
   "subtitle_lectures": []

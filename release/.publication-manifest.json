@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-25T14:22:03.861208+00:00",
+  "generated_at": "2026-12-25T14:23:11.356602+00:00",
   "source_logical_repository": "master-ek-learning-library-private-factory",
-  "source_commit": "cedb5c01314e64979e1f2a61059a468c8ee76281",
+  "source_commit": "354af79862c6d8351513b926458b7d21301c5691",
   "builder": "scripts/build_public_release_snapshot_core.py",
   "builder_git_blob": "",
   "publication_mode": "incremental-core-final-qc-gated",
@@ -115,7 +115,8 @@
       110,
       112,
       113,
-      114
+      114,
+      117
     ],
     "gate_module": "scripts/publishable_lectures_core.py",
     "timing_subtitles_required": false,
@@ -151,23 +152,23 @@
     },
     {
       "path": "data/core.json",
-      "sha256": "6ffcde5a5f753bf0fff41ea98ec7a51c5dc17cf81001b2108b8cc6aa1c34fd16",
-      "bytes": 220481
+      "sha256": "d537a36ebc779a802365ed6c413922d2b3747751408f548ac186b160b2eda7b1",
+      "bytes": 220480
     },
     {
       "path": "data/en.json",
-      "sha256": "f7485dc4e7419a8cccbf3e18b154d8f3799613389f1a3ac520a0ae33796070d4",
-      "bytes": 2731655
+      "sha256": "cf19bacdee8fc30e7aca87c94a8265985191dc9f9726b2174dee0b1e7cd22d8e",
+      "bytes": 2763033
     },
     {
       "path": "data/ru.json",
-      "sha256": "dd2d7d55da5bfe85006ed67838eb6bd13f8b351d0379785ea1ec6150c0bf6e9a",
-      "bytes": 4274697
+      "sha256": "949f3ad4144f790456458b181073ee7aada19b4e0f5f671ff7c8133869461724",
+      "bytes": 4341908
     },
     {
       "path": "data/te.json",
-      "sha256": "b43f898eaa89938bc34a3389a947bace80e9b8f8c671323c403f7975eea7d90f",
-      "bytes": 5286726
+      "sha256": "afe981c486a6b5e5d479ede2dba3738aceac7d97859afaedc0774cf83dc1e741",
+      "bytes": 5378732
     },
     {
       "path": "favicon.svg",
@@ -176,7 +177,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "4b9b570c9ab7ee5b83c70ce2105213b1b4168c3ee21582a6f362a8bbd02b41cb",
+      "sha256": "d8850c868ae00d3a58b7a4cf4abe506f2eecf0a1dc3fb0cdfa377bd7814395b1",
       "bytes": 2345
     },
     {
@@ -191,8 +192,8 @@
     },
     {
       "path": "status.json",
-      "sha256": "29aea8a97e564b51b63e0db1c430b6c57a0f1879f67f2f2cbdf24cc3ffaa82e7",
-      "bytes": 1648
+      "sha256": "f75b28fe811a0b7f4fa03c50d24e9e7c32073e4ab33b4ce672261793e1e32faf",
+      "bytes": 1659
     },
     {
       "path": "style.css",
@@ -200,6 +201,6 @@
       "bytes": 8862
     }
   ],
-  "snapshot_hash": "0cdc908ef6c9ceb41cc24f8fd48fb04c9e32f4cb49c7c67a8a500780e3bf1d06",
+  "snapshot_hash": "d85c0a2366ae9ec647d5c42adcc659ec379767ceecedaffa17a8c27a5c620afe",
   "public_commit_evidence": "Public commit/deployment SHA is recorded by the local publisher after this snapshot is pushed."
 }
