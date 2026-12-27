@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T09:51:12.077601+00:00",
+  "generated_at": "2026-12-27T10:52:12.432127+00:00",
   "source_logical_repository": "master-ek-learning-library-private-factory",
-  "source_commit": "851e4dec266d4b57e01ca819f53f6b2d1a026834",
+  "source_commit": "75ef5ea5e9b0f7bc78fe7a5e881f918566ead956",
   "builder": "scripts/build_public_release_snapshot_core.py",
   "builder_git_blob": "",
   "publication_mode": "incremental-core-final-qc-gated",
@@ -170,18 +170,18 @@
     },
     {
       "path": "data/en.json",
-      "sha256": "7f17c74eea6d2d2a630f9cbecf7a4a28f7f503b16b0ada3d1a9bae7188c6dbd2",
-      "bytes": 3206161
+      "sha256": "1097b131f7aa8af6369e4760d431ee07fe29053b62e9ce8a31416ceb947a0653",
+      "bytes": 3205473
     },
     {
       "path": "data/ru.json",
-      "sha256": "1a31a8e6228854cb39b78f59a5b3294dba7893c733a239e7989bb355f4ef1540",
-      "bytes": 5187852
+      "sha256": "361e90eec9275db124d97b459ad1d215d09e24d7014c8b0793ad70a1ca59dd6e",
+      "bytes": 5187954
     },
     {
       "path": "data/te.json",
-      "sha256": "9f8bc80779101ed8845a29d24590813886d85365a668653e5577e1ce0442261a",
-      "bytes": 6546691
+      "sha256": "5f7ec406d9a213af5305336d339bb33bf83f616a09f4c7be99112fb8269a25b0",
+      "bytes": 6547806
     },
     {
       "path": "favicon.svg",
@@ -190,7 +190,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "7d5d975313cf1953db1d0f9e30e6769ca9138951271f5a0d6a7b89ce29d78984",
+      "sha256": "3b212ab08b49bae4280a19113c259e3ebe70fcfed31310dd38227699c0023909",
       "bytes": 2345
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "path": "status.json",
-      "sha256": "f9c489fe142d22fb56b73d8d02c0f0bf18d0e837e148f9a84537c821e0df9e9a",
+      "sha256": "35ed056fbc976b2ea5feff1eca1ec124dcf8ca9ced264b0509e1638a18f4a6ce",
       "bytes": 1794
     },
     {
@@ -214,6 +214,6 @@
       "bytes": 8862
     }
   ],
-  "snapshot_hash": "5c30d1cfff4e7cf39bb56ca51632fbbad881d718ca20259a3533d491058d9282",
+  "snapshot_hash": "0dfb4a7912cdda84c58a1fbdab0f8341bd1e65a5e952376fca0fe94b2e48a9d3",
   "public_commit_evidence": "Public commit/deployment SHA is recorded by the local publisher after this snapshot is pushed."
 }
