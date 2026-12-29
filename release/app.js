@@ -44,7 +44,46 @@ ru: {brand:'Гомеопатия',remedies:'Препараты',lectures:'Все
  short:'Введите ещё несколько букв.',found:(a,b)=>`Фрагментов: ${a}, лекций: ${b}`,none:'Ничего не найдено. Попробуйте более короткое слово.',allhits:n=>`Все фрагменты этой лекции (${n})`,more:'Показать ещё лекции',
  matches:'Препараты, идеи и люди',companion:'Пояснения',close:'Закрыть',alias:'Также',inthis:'В этой лекции',background:'Справка',discuss:'Лекции, где это обсуждается',related:'Связанные темы',external:'Дополнительно',image:'Посмотреть изображение',
  dev:'Развитие учения',introduced:'Введение',revisited:'Возвращение',clarified:'Уточнение',deepened:'Углубление',applied:'Применение',every:'Найти все фрагменты с этим названием',
- all:'Все',concept:'Понятия',remedy:'Препараты',person:'Люди',text:'Тексты',place:'Места',ideasIntro:'Из лекций по философии. Для каждого показано, где он об этом говорит.',fallback:'Русского конспекта этой лекции пока нет; показан английский.'}
+ all:'Все',concept:'Понятия',remedy:'Препараты',person:'Люди',text:'Тексты',place:'Места',ideasIntro:'Из лекций по философии. Для каждого показано, где он об этом говорит.',fallback:'Русского конспекта этой лекции пока нет; показан английский.'},
+fr: {brand:'Homéopathie',remedies:'Remèdes',lectures:'Toutes les leçons',ideas:'Idées et personnes',search:'Chercher dans toutes les leçons…',
+ eyebrow:'Cours enregistrés, mis par écrit leçon par leçon',h1:'L’homéopathie telle que l’enseignait Master E.K.',
+ intro:'Le Dr Ekkirala Krishnamacharya (1926–1984), connu sous le nom de Master E.K., était un enseignant, auteur et praticien de l’homéopathie indien. Voici ses cours, destinés aux étudiants et praticiens de l’homéopathie et à tous ceux qui suivent son enseignement.',
+ lookup:'Consulter un remède',start:'Première visite ? Commencez par la leçon 1',ready:(a,b)=>`${a} leçons prêtes sur ${b}.`,disc:'Pour l’étude et à titre de référence historique ; ceci n’est pas un avis médical.',
+ quote:'Homéo veut dire semblable. L’homéopathie est la manière de servir les malades selon la loi des semblables.',from:'Extrait de la leçon 1',
+ cont:'Reprendre là où vous vous êtes arrêté',course:'Le cours',jp:'Philosophie, premier cycle',sp:'Philosophie, cycle avancé',mm:'Matière médicale',n:n=>n+' leçons',begin:'commencez ici',deeper:'pour approfondir',byrem:'remède par remède',
+ dots:'Un point par leçon. Un point plein : la leçon peut être lue.',returns:'Les idées sur lesquelles il revient',allideas:'Toutes les idées, les remèdes et les personnes',yt:'Enregistrements d’origine : la liste des 117 leçons sur YouTube ↗',
+ home:'Accueil',first:'Lire depuis la première partie',notready:'Cette leçon n’est pas encore prête.',notyet:'pas encore prête',part:'Partie',of:'sur',covers:'Ce que traite cette partie',also:'Également évoqué dans d’autres leçons',
+ watch:'Voir sur YouTube ↗',contents:'Dans cette leçon',prev:'Précédente',next:'Suivante',lecture:'leçon',smaller:'Texte plus petit',larger:'Texte plus grand',copy:'Copier le lien',copied:'Lien copié',
+ short:'Saisissez encore quelques lettres.',found:(a,b)=>`Passages : ${a} ; leçons : ${b}`,none:'Aucun résultat. Essayez un mot plus court ou une autre orthographe.',allhits:n=>`Tous les passages de cette leçon (${n})`,more:'Afficher plus de leçons',
+ matches:'Remèdes, idées et personnes',companion:'Aide à l’étude',close:'Fermer',alias:'Aussi',inthis:'Dans cette leçon',background:'Contexte',discuss:'Leçons qui en parlent',related:'Voir aussi',external:'Pour aller plus loin',image:'Voir l’image',
+ dev:'Comment l’enseignement se développe',introduced:'Introduction',revisited:'Reprise',clarified:'Précision',deepened:'Approfondissement',applied:'Application',every:'Trouver tous les passages qui le nomment',
+ all:'Tout',concept:'Idées',remedy:'Remèdes',person:'Personnes',text:'Textes',place:'Lieux',ideasIntro:'Tirées des leçons de philosophie. Chacune montre où il en parle.',fallback:'La traduction française de cette leçon n’est pas encore prête ; le texte anglais est affiché.'},
+de: {brand:'Homöopathie',remedies:'Mittel',lectures:'Alle Vorlesungen',ideas:'Ideen und Personen',search:'Alle Vorlesungen durchsuchen…',
+ eyebrow:'Aufgezeichneter Unterricht, Vorlesung für Vorlesung niedergeschrieben',h1:'Homöopathie, wie Master E.K. sie lehrte',
+ intro:'Dr. Ekkirala Krishnamacharya (1926–1984), bekannt als Master E.K., war ein indischer Lehrer, Autor und praktizierender Homöopath. Dies sind seine Vorlesungen für Studierende und Praktiker der Homöopathie und für alle, die seiner Lehre folgen.',
+ lookup:'Ein Mittel nachschlagen',start:'Neu hier? Beginnen Sie mit Vorlesung 1',ready:(a,b)=>`${a} von ${b} Vorlesungen sind fertig.`,disc:'Zum Studium und als historische Referenz; kein medizinischer Rat.',
+ quote:'Homöo bedeutet ähnlich. Homöopathie ist die Art, den Kranken nach dem Ähnlichkeitsgesetz zu dienen.',from:'Aus Vorlesung 1',
+ cont:'Dort weiterlesen, wo Sie aufgehört haben',course:'Der Kurs',jp:'Philosophie für Anfänger',sp:'Philosophie für Fortgeschrittene',mm:'Materia Medica',n:n=>n+' Vorlesungen',begin:'hier beginnen',deeper:'zur Vertiefung',byrem:'Mittel für Mittel',
+ dots:'Ein Punkt je Vorlesung. Ein gefüllter Punkt kann gelesen werden.',returns:'Gedanken, auf die er immer wieder zurückkommt',allideas:'Alle Ideen, Mittel und Personen',yt:'Originalaufnahmen: die YouTube-Playlist mit 117 Vorlesungen ↗',
+ home:'Startseite',first:'Ab dem ersten Teil lesen',notready:'Diese Vorlesung ist noch nicht fertig.',notyet:'noch nicht fertig',part:'Teil',of:'von',covers:'Was dieser Teil behandelt',also:'Auch in anderen Vorlesungen erwähnt',
+ watch:'Auf YouTube ansehen ↗',contents:'In dieser Vorlesung',prev:'Zurück',next:'Weiter',lecture:'Vorlesung',smaller:'Kleinere Schrift',larger:'Größere Schrift',copy:'Link kopieren',copied:'Link kopiert',
+ short:'Geben Sie noch ein paar Buchstaben ein.',found:(a,b)=>`Fundstellen: ${a}, Vorlesungen: ${b}`,none:'Nichts gefunden. Versuchen Sie ein kürzeres Wort oder eine andere Schreibweise.',allhits:n=>`Alle Fundstellen in dieser Vorlesung (${n})`,more:'Weitere Vorlesungen anzeigen',
+ matches:'Mittel, Ideen und Personen',companion:'Lernhilfe',close:'Schließen',alias:'Auch',inthis:'In dieser Vorlesung',background:'Hintergrund',discuss:'Vorlesungen, die davon handeln',related:'Verwandtes',external:'Weiterführende Literatur',image:'Bild ansehen',
+ dev:'Wie sich die Lehre entfaltet',introduced:'Eingeführt',revisited:'Wieder aufgegriffen',clarified:'Geklärt',deepened:'Vertieft',applied:'Angewendet',every:'Alle Stellen finden, die es nennen',
+ all:'Alle',concept:'Ideen',remedy:'Mittel',person:'Personen',text:'Schriften',place:'Orte',ideasIntro:'Aus den Philosophie-Vorlesungen. Bei jeder sehen Sie, wo er davon spricht.',fallback:'Die deutsche Übersetzung dieser Vorlesung ist noch nicht fertig; angezeigt wird der englische Text.'},
+nl: {brand:'Homeopathie',remedies:'Middelen',lectures:'Alle lessen',ideas:'Ideeën en personen',search:'Zoek in alle lessen…',
+ eyebrow:'Opgenomen lessen, les voor les uitgeschreven',h1:'Homeopathie zoals Master E.K. die onderwees',
+ intro:'Dr. Ekkirala Krishnamacharya (1926–1984), bekend als Master E.K., was een Indiase leraar, auteur en homeopaat. Dit zijn zijn lessen, voor studenten en beoefenaars van de homeopathie en voor iedereen die zijn onderricht volgt.',
+ lookup:'Zoek een middel op',start:'Nieuw hier? Begin bij les 1',ready:(a,b)=>`${a} van de ${b} lessen zijn klaar.`,disc:'Voor studie en historische raadpleging; geen medisch advies.',
+ quote:'Homeo betekent gelijkend. Homeopathie is de manier om zieken te dienen volgens de wet van de gelijkenis.',from:'Uit les 1',
+ cont:'Verder waar u was gebleven',course:'De cursus',jp:'Filosofie voor beginners',sp:'Filosofie voor gevorderden',mm:'Materia Medica',n:n=>n+' lessen',begin:'begin hier',deeper:'verdieping',byrem:'middel voor middel',
+ dots:'Eén stip per les. Een gevulde stip kan gelezen worden.',returns:'Ideeën waarop hij terugkomt',allideas:'Alle ideeën, middelen en personen',yt:'Originele opnamen: de YouTube-afspeellijst met 117 lessen ↗',
+ home:'Startpagina',first:'Lees vanaf het eerste deel',notready:'Deze les is nog niet klaar.',notyet:'nog niet klaar',part:'Deel',of:'van',covers:'Wat dit deel behandelt',also:'Ook in andere lessen besproken',
+ watch:'Bekijk op YouTube ↗',contents:'In deze les',prev:'Vorige',next:'Volgende',lecture:'les',smaller:'Kleinere tekst',larger:'Grotere tekst',copy:'Link kopiëren',copied:'Link gekopieerd',
+ short:'Typ nog een paar letters.',found:(a,b)=>`Passages: ${a}, lessen: ${b}`,none:'Niets gevonden. Probeer een korter woord of een andere spelling.',allhits:n=>`Alle passages in deze les (${n})`,more:'Meer lessen tonen',
+ matches:'Middelen, ideeën en personen',companion:'Studiehulp',close:'Sluiten',alias:'Ook',inthis:'In deze les',background:'Achtergrond',discuss:'Lessen die erover gaan',related:'Verwant',external:'Verder lezen',image:'Bekijk de afbeelding',
+ dev:'Hoe het onderricht zich ontwikkelt',introduced:'Ingevoerd',revisited:'Opnieuw bekeken',clarified:'Verduidelijkt',deepened:'Verdiept',applied:'Toegepast',every:'Alle passages zoeken die het noemen',
+ all:'Alles',concept:'Ideeën',remedy:'Middelen',person:'Personen',text:'Geschriften',place:'Plaatsen',ideasIntro:'Uit de filosofielessen. Bij elk ziet u waar hij erover spreekt.',fallback:'De Nederlandse vertaling van deze les is nog niet klaar; de Engelse tekst wordt getoond.'}
 };
 
 const ICON = {
@@ -84,7 +123,7 @@ function blocks(p) {
 }
 const heads = p => blocks(p).map((b, i) => ({b, i})).filter(o => o.b.h && o.b.h < 4);
 /* Some notes open with a stock heading that says nothing about the lecture; skip those. */
-const STOCK = /^(о чём это занятие|введение|обзор|итоги|పరిచయం|సారాంశం|introduction|overview|summary|core study note)(\s*\(.*\))?$|materia medica|^\d{3}\b|^[\w ]+-\s?\d+$/i;
+const STOCK = /^(о чём это занятие|введение|обзор|итоги|పరిచయం|సారాంశం|introduction|overview|summary|core study note|vue d['’]ensemble|aperçu|résumé|überblick|übersicht|einleitung|einführung|zusammenfassung|overzicht|inleiding|samenvatting)(\s*\(.*\))?$|materia medica|^\d{3}\b|^[\w ]+-\s?\d+$/i;
 const tidy = s => clean(s || '').replace(/^([IVX]+|\d+)\.\s+/, '').replace(/^[“"«](.*)[”"»]$/, '$1');
 function headingTitle(p, lang) {
   const pack = packs[lang] && packs[lang][p];
