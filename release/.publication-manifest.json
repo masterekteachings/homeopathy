@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-30T11:34:52.763087+00:00",
+  "generated_at": "2026-12-30T11:44:37.163981+00:00",
   "source_logical_repository": "master-ek-learning-library-private-factory",
   "source_commit": "511a6604bc4d1117742d32e558191e8703f49384",
   "builder": "scripts/build_public_release_snapshot_core.py",
@@ -219,7 +219,7 @@
     },
     {
       "path": "status.json",
-      "sha256": "0a58b1ed0466d6c1259bc6373ccdfb7e9989a400ecc91f3912e570c2b3232e72",
+      "sha256": "d461bbe07e9afca8c3a895cf29ff6ff7360e438c76850d297cbb9c7e2b1b7181",
       "bytes": 1794
     },
     {
@@ -228,6 +228,6 @@
       "bytes": 8877
     }
   ],
-  "snapshot_hash": "6b486b5616ede5ecd5b67e298b629aad07270d62b55eca1f4dff141e1553e4a1",
+  "snapshot_hash": "5ebd33a03e10c97d891283a7166e523d6cdc139ad7f043a84caf8085921f0c0b",
   "public_commit_evidence": "Public commit/deployment SHA is recorded by the local publisher after this snapshot is pushed."
 }
