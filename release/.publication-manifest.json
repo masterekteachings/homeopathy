@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T10:25:23.192464+00:00",
+  "generated_at": "2026-12-31T10:41:24.010375+00:00",
   "source_logical_repository": "master-ek-learning-library-private-factory",
   "source_commit": "7fad790c35623e9b27e26caa9423df38c568cb85",
   "builder": "scripts/build_public_release_snapshot_core.py",
@@ -179,8 +179,8 @@
     },
     {
       "path": "data/fr.json",
-      "sha256": "606ee89e523529f44a8047df62248ccdace8d4390bdb4d2bbc515181b17cb788",
-      "bytes": 3296902
+      "sha256": "1be2192c1ca3274c747baa7d0487c4745c2b818f7d58d99bd54ede15e97a94ca",
+      "bytes": 3338897
     },
     {
       "path": "data/nl.json",
@@ -204,7 +204,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "bf054d14e41663303349cc03c495d389f12ffa149444e5a29f8fcffee56ef71c",
+      "sha256": "bcb4454edbaab68bdb5ef285e4cf232263356a03d80a64becedc0101b36edba7",
       "bytes": 2560
     },
     {
@@ -219,7 +219,7 @@
     },
     {
       "path": "status.json",
-      "sha256": "41384cb92a8467fcb0ae56bc261f7a90ec1be1ad4a2d3750508fbeda79c590c1",
+      "sha256": "a42529c89b15bb4e053e5ff34c86a5dcd88d163be88dfcd303b7b884bfb48e11",
       "bytes": 1794
     },
     {
@@ -228,6 +228,6 @@
       "bytes": 8877
     }
   ],
-  "snapshot_hash": "ee67cf9768f39aa33ff373cd8ec681b4ff62b437d1a1cfbf7ef4df1fdaa37d33",
+  "snapshot_hash": "2588e8084759024f9717aa41293726047a5d5e5c2c6b266ec86a09ea13d90522",
   "public_commit_evidence": "Public commit/deployment SHA is recorded by the local publisher after this snapshot is pushed."
 }
